@@ -7,5 +7,3 @@ Table of Contents:
 3. [FetchRewardsTakeHomeTest.ipynb](https://github.com/DatanerdJ/Fetch_OA/blob/main/wiki/FetchRewardsTakeHomeTest.ipynb)
 4. [emailforstakeholder.pdf](https://github.com/DatanerdJ/Fetch_OA/blob/main/wiki/emailforstakeholder.pdf)
 
-
-https://github.com/DatanerdJ/Fetch_OA/wiki/_new
