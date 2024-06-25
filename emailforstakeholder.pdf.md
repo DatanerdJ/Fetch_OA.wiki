@@ -2,6 +2,7 @@
 I hope this message finds you well. I've conducted a detailed data modeling and analysis exercise as part of our ongoing efforts to enhance the Fetch Rewards system. This analysis focuses on the relationships between brand names and receipt rewards, specifically aiming to compare various metrics for receipts with different reward statuses.
 ## Overview of the project:
 Let’s See the Data Transformation Cycle Diagram
+
 ![image](https://github.com/DatanerdJ/Fetch_OA/assets/173595988/ca809008-c91d-4cdb-8fb1-44e04dc175f4)
  
 From the diagram, we can see, the data was initially generated in Json structure, then we transformed the data into a Python to perform the Exploratory Data analysis and performed the queries in my SQL.
@@ -28,5 +29,4 @@ Overall, resolving these issues will pave the way for implementing a robust data
 ## Anticipated Challenges:
 Scaling and Performance: As we refine our datasets and integrate more complex analyses, maintaining performance and scalability in production environments will be crucial. Implementing more efficient data processing pipelines and considering cloud-based solutions for data storage and computation could be vital steps. I would love to discuss these points further and schedule a time to dive deeper into these observations. 
 Thank you for your time and attention to these matters. I look forward to your guidance and any further questions you may have.
-Best Regards,
-Janhvi
+
