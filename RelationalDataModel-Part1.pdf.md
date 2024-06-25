@@ -1,6 +1,7 @@
 
 
-Fetch Rewards Coding Exercise - Part One 
+Fetch Rewards Coding Exercise 
+- Part One 
 The main purpose of a data warehouse is to support analytical queries by storing the data in a columnbased database. 
 Based on the data captured in JSON and their respective attributes, I decided to create a dimensional 
 model of type Snowflake Schema. It consists of one fact table RewardsPoints which is the center point of 
