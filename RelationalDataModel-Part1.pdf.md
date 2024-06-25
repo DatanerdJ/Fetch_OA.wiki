@@ -1,6 +1,6 @@
 
 
-#Fetch Rewards Coding Exercise
+# Fetch Rewards Coding Exercise
 
 The main purpose of a data warehouse is to support analytical queries by storing the data in a columnbased database. 
 Based on the data captured in JSON and their respective attributes, I decided to create a dimensional 
