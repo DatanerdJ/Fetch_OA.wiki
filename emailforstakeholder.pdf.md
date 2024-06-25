@@ -5,7 +5,8 @@ Let’s See the Data Transformation Cycle Diagram
 
 ![image](https://github.com/DatanerdJ/Fetch_OA/assets/173595988/ca809008-c91d-4cdb-8fb1-44e04dc175f4)
  
-From the diagram, we can see, the data was initially generated in Json structure, then we transformed the data into a Python to perform the Exploratory Data analysis and performed the queries in my SQL.
+#From the diagram, we can see, the data was initially generated in Json structure, then we transformed the data into a Python to perform the Exploratory Data analysis and performed the queries in my SQL.
+
 Currently, data is structured in JSON format across three main files: brands, receipts, and users. Due to the inherent complexity of analyzing data directly from JSON, I propose creating a data warehouse to organize this data into tables. This approach will facilitate easier and faster generation of reports and analytics. Please refer to the attached data model diagram for your review. Feel free to message me with any questions.
 ## Clarifications and Concerns:
 ## JSON Files:
