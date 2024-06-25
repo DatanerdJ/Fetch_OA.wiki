@@ -14,7 +14,7 @@ Currently, data is structured in JSON format across three main files: brands, re
 Brand-Receipt Mapping: Currently, there's no direct link between brands and receipts in the JSON files, except for the `cpg_id` (rewards product partner ID) stored in the receipts file's item list. Can we establish a mapping between these two tables to directly associate the brand of an item scanned in receipts?
 Brand Code Consistency: I noticed discrepancies where the `brandCode` in the receipts item list does not match the `brandCode` in the Brands table. Are these discrepancies intentional, or should we work towards aligning them for consistency?
 ## Data Quality Issues:
-Missing Values: There are numerous columns in the data with missing or null values. These columns need further investigation to determine their relevance for current and future analyses. If critical, we should devise methods to populate these missing values.  
+*Missing Values*: There are numerous columns in the data with missing or null values. These columns need further investigation to determine their relevance for current and future analyses. If critical, we should devise methods to populate these missing values.  
 Duplicate Records: About half of the entries in the Users table appear to be duplicated. I recommend removing these duplicate rows before inserting data into the data warehouse to maintain data integrity.
 Receipt Status Distribution: There are no receipts with 'Accepted' status in the dataset, and other receipt statuses are unevenly distributed. This imbalance could pose challenges for future analytics and predictive modeling. Collecting more data is advisable to address these quality issues.
 ## Other Considerations:
